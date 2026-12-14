@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240"><style>@import url('https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&amp;family=Cormorant+Garamond:wght@500;600&amp;display=swap');</style><rect width="240" height="240" rx="56" fill="#faf6f0"/>
+    <rect x="3.5" y="3.5" width="233" height="233" rx="53" fill="none" stroke="#cbb089" stroke-width="7"/>
+    <text x="116" y="178" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-weight="600" font-size="170" fill="#161414">Z</text>
+    <circle cx="170" cy="62" r="17" fill="#c8102e"/><circle cx="164" cy="56" r="5" fill="#ffffff" opacity=".7"/></svg>

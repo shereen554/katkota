@@ -1,0 +1,481 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Ecommerce Screen Flows</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a right-hand table of contents (RTL) beside one reading column; each flow = intro, chart, screen notes. */
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --fg: #1b2430;
+  --muted: #5b6676;
+  --line: #dde2ea;
+  --accent: #0f6d6a;
+  --accent-soft: #e2f1f0;
+  --yes: #1f7a3d;
+  --no: #b23b2c;
+  --code-bg: #eef1f5;
+  --font-body: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #11161c; --surface: #18202a; --fg: #e6ebf1; --muted: #9aa6b5; --line: #2a3542;
+    --accent: #4fc1bb; --accent-soft: #163634; --yes: #5cc47f; --no: #ef7a6a; --code-bg: #1f2935;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #11161c; --surface: #18202a; --fg: #e6ebf1; --muted: #9aa6b5; --line: #2a3542;
+  --accent: #4fc1bb; --accent-soft: #163634; --yes: #5cc47f; --no: #ef7a6a; --code-bg: #1f2935;
+  color-scheme: dark;
+}
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 16px; line-height: 1.75;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.page { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 40px; padding-block: 32px 64px; }
+nav.toc { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 16px); align-self: start; font-size: 14px; }
+nav.toc p { margin: 0 0 8px; color: var(--muted); font-size: 12px; letter-spacing: .04em; }
+nav.toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+nav.toc a { display: block; padding: 6px 10px; border-radius: 6px; color: var(--fg); text-decoration: none; }
+nav.toc a:hover, nav.toc a:focus-visible { background: var(--accent-soft); color: var(--accent); outline: none; }
+main { min-width: 0; display: grid; gap: 56px; }
+header h1 { font-size: 32px; line-height: 1.3; margin: 0 0 8px; text-wrap: balance; }
+header p { margin: 0; color: var(--muted); max-width: 68ch; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 18px; font-size: 14px; color: var(--muted); }
+.legend b { color: var(--fg); font-weight: 500; }
+section { display: grid; gap: 16px; scroll-margin-top: 16px; }
+section h2 { font-size: 23px; margin: 0; text-wrap: balance; }
+section h2 small { display: block; font-size: 13px; color: var(--muted); font-weight: 400; font-family: var(--font-mono); direction: ltr; text-align: right; }
+section > p { margin: 0; max-width: 72ch; }
+.chart { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; overflow-x: auto; }
+.chart pre.mermaid { margin: 0; direction: ltr; text-align: center; background: transparent; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.table-wrap { overflow-x: auto; }
+th, td { text-align: right; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 500; font-size: 13px; }
+code { font-family: var(--font-mono); font-size: 13px; background: var(--code-bg); padding: 1px 6px; border-radius: 4px; direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
+.note { border-inline-start: 3px solid var(--accent); padding: 8px 14px; background: var(--accent-soft); border-radius: 0 6px 6px 0; max-width: 72ch; }
+.gap { border-inline-start-color: var(--no); }
+.yes { color: var(--yes); font-weight: 500; }
+.no { color: var(--no); font-weight: 500; }
+@media (max-width: 860px) {
+  .page { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  nav.toc { position: static; }
+  nav.toc ol { display: flex; flex-wrap: wrap; gap: 6px; }
+  nav.toc a { border: 1px solid var(--line); padding: 4px 10px; }
+  header h1 { font-size: 26px; }
+}
+</style>
+
+<div class="page" dir="rtl" lang="ar">
+<nav class="toc" aria-label="المحتويات">
+  <p>المحتويات</p>
+  <ol>
+    <li><a href="#roles">1. الدخول والأدوار</a></li>
+    <li><a href="#catalog">2. تصفح المنتجات</a></li>
+    <li><a href="#cart">3. السلة</a></li>
+    <li><a href="#checkout">4. إتمام الطلب</a></li>
+    <li><a href="#customer-orders">5. طلبات العميل</a></li>
+    <li><a href="#admin-orders">6. إدارة الطلبات (الأدمن)</a></li>
+    <li><a href="#company-parts">7. شاشة الشركة: أجزاء الطلبات</a></li>
+    <li><a href="#company-offers">8. شاشة الشركة: الأسعار والخصم</a></li>
+    <li><a href="#shein-customer">9. SHEIN: العميل</a></li>
+    <li><a href="#shein-admin">10. SHEIN: الأدمن والدفعات</a></li>
+    <li><a href="#notifications">11. الإشعارات</a></li>
+    <li><a href="#statuses">12. جدول الحالات</a></li>
+    <li><a href="#gaps">13. حاجات ناقصة</a></li>
+  </ol>
+</nav>
+
+<main>
+<header>
+  <h1>مسارات الشاشات في السيستم</h1>
+  <p>المستند ده بيشرح للفرونت كل شاشة بتمشي إزاي، وإيه القرار اللي بيتاخد عند كل خطوة، وأنهي API بيتنده. كل رسمة بتبدأ من اللي المستخدم بيعمله، وكل معين (◇) هو سؤال إجابته نعم أو لا. كل الـ Endpoints محتاجة توكن، ما عدا تصفح المنتجات ودول SHEIN.</p>
+  <div class="legend">
+    <span><b>مستطيل</b>: شاشة أو خطوة</span>
+    <span><b>معين</b>: سؤال (نعم / لا)</span>
+    <span><span class="yes">نعم</span> / <span class="no">لا</span>: اتجاه السهم</span>
+    <span><b>رسالة الخطأ</b>: الـ API بيرجع <code>{code, message}</code> والرسالة بلغة <code>Accept-Language</code></span>
+  </div>
+</header>
+
+<section id="roles">
+  <h2>1. الدخول والأدوار<small>/api/auth</small></h2>
+  <p>فيه 3 أنواع مستخدمين، وكل نوع بيشوف شاشات مختلفة. الفرونت بيعرف النوع من <code>roles</code> في <code>GET /api/auth/me</code>.</p>
+  <div class="chart"><pre class="mermaid">
+flowchart TD
+  A["فتح التطبيق"] --> B{"عنده توكن صالح؟"}
+  B -->|لا| C["شاشة الدخول&lt;br/&gt;POST /api/auth/login"]
+  C --> C2{"عنده حساب؟"}
+  C2 -->|لا| R["شاشة التسجيل&lt;br/&gt;POST /api/auth/register&lt;br/&gt;بيبقى Customer تلقائيًا"]
+  R --> C
+  C2 -->|نعم| T["حفظ accessToken و refreshToken"]
+  B -->|نعم| M["GET /api/auth/me"]
+  T --> M
+  M --> D{"roles فيها Admin؟"}
+  D -->|نعم| AD["لوحة الأدمن"]
+  D -->|لا| E{"roles فيها Company؟"}
+  E -->|نعم| CO["لوحة الشركة&lt;br/&gt;المستخدم ممكن يكون في أكتر من شركة"]
+  E -->|لا| CU["المتجر للعميل"]
+  M -. "التوكن انتهى" .-> RF["POST /api/auth/refresh"]
+  RF --> M
+  </pre></div>
+  <p class="note">المستخدم الواحد ممكن يكون تبع أكتر من شركة. كل شاشات الشركة بيبقى فيها <code>companyId</code> في الرابط، والأدمن يقدر يفتح أي شركة.</p>
+</section>
+
+<section id="catalog">
+  <h2>2. تصفح المنتجات<small>GET /api/storefront/products</small></h2>
+  <p>القائمة بتعرض المنتجات اللي ليها عرض شغال من شركة واحدة على الأقل. نفس المنتج ممكن يتباع من كذا شركة بأسعار مختلفة، ولكل شركة خصمها.</p>
+  <div class="chart"><pre class="mermaid">
+flowchart TD
+  A["قائمة المنتجات"] --> F{"اختار فلتر؟"}
+  F -->|نعم| F2["companyId و brandId و categoryId&lt;br/&gt;كل واحد اختياري، ولو أكتر من واحد لازم يتحققوا كلهم&lt;br/&gt;القسم بيشمل الأقسام اللي تحته"]
+  F2 --> L["GET /api/storefront/products?page&amp;pageSize"]
+  F -->|لا| L
+  L --> P["كارت المنتج: يبدأ من startingPrice"]
+  P --> DQ{"startingOriginalPrice موجود؟"}
+  DQ -->|نعم| DS["اعرض السعر القديم مشطوب&lt;br/&gt;والجديد ونسبة الخصم"]
+  DQ -->|لا| NS["اعرض السعر بس"]
+  DS --> OPEN["فتح المنتج&lt;br/&gt;GET /api/storefront/products/{id}"]
+  NS --> OPEN
+  OPEN --> V["اختيار الـ Variant: لون ومقاس"]
+  V --> O["قائمة الشركات اللي بتبيعه&lt;br/&gt;من الأرخص للأغلى"]
+  O --> ST{"stockQuantity أكبر من 0؟"}
+  ST -->|لا| UN["زرار الإضافة متقفل: غير متاح"]
+  ST -->|نعم| ADD["إضافة للسلة بالـ variantId و companyId"]
+  </pre></div>
+  <div class="table-wrap"><table>
+    <tr><th>الحالة</th><th>اللي يظهر</th></tr>
+    <tr><td>فلتر ID صفر أو سالب</td><td><code>400 invalid_filter</code></td></tr>
+    <tr><td>ID مش موجود</td><td>قائمة فاضية <code>[]</code></td></tr>
+    <tr><td>منتج مخفي أو مالوش عروض</td><td><code>404</code> في صفحة المنتج</td></tr>
+  </table></div>
+</section>
+
+<section id="cart">
+  <h2>3. السلة<small>/api/cart</small></h2>
+  <p>كل سطر في السلة عبارة عن Variant من شركة معينة. نفس الـ Variant من شركتين بيبقوا سطرين منفصلين. الأسعار في السلة بتتحسب من جديد كل ما تتفتح.</p>
+  <div class="chart"><pre class="mermaid">
+flowchart TD
+  A["إضافة للسلة&lt;br/&gt;POST /api/cart/items"] --> B{"العرض شغال؟"}
+  B -->|لا| E1["offer_unavailable 400"]
+  B -->|نعم| C{"الكمية متاحة في المخزون؟"}
+  C -->|لا| E2["insufficient_stock 409"]
+  C -->|نعم| D{"نفس الـ Variant من نفس الشركة موجود في السلة؟"}
+  D -->|نعم| D1["الكمية بتزيد على نفس السطر"]
+  D -->|لا| D2["سطر جديد"]
+  D1 --> S["شاشة السلة&lt;br/&gt;GET /api/cart"]
+  D2 --> S
+  S --> Q{"عايز يغيّر الكمية؟"}
+  Q -->|نعم| Q1["PUT /api/cart/items/{itemId}"]
+  Q1 --> S
+  Q -->|لا| R{"عايز يمسح سطر؟"}
+  R -->|نعم| R1["DELETE /api/cart/items/{itemId}&lt;br/&gt;المسح نهائي"]
+  R1 --> S
+  R -->|لا| G{"canCheckout = true؟"}
+  G -->|لا| G1["اعرض السطور اللي فيها مشكلة:&lt;br/&gt;isAvailable أو hasEnoughStock = false"]
+  G -->|نعم| CH["زرار إتمام الطلب"]
+  </pre></div>
+</section>
+
+<section id="checkout">
+  <h2>4. إتمام الطلب<small>POST /api/orders/checkout</small></h2>
+  <p>السلة كلها بتتحول لـ<strong>طلب واحد</strong> حتى لو فيها منتجات من أكتر من شركة. الدفع عند الاستلام بس. والعميل بيشوف رقم طلب واحد زي <code>ORD-000123</code>.</p>
+  <div class="chart"><pre class="mermaid">
+flowchart TD
+  A["شاشة إتمام الطلب"] --> B{"عنده عنوان محفوظ؟&lt;br/&gt;GET /api/addresses"}
+  B -->|لا| B1["إضافة عنوان&lt;br/&gt;POST /api/addresses"]
+  B1 --> C
+  B -->|نعم| C["اختيار العنوان، والافتراضي متختار"]
+  C --> N["ملاحظة اختيارية"]
+  N --> P["تأكيد: الدفع عند الاستلام"]
+  P --> API["POST /api/orders/checkout&lt;br/&gt;addressId و notes"]
+  API --> E{"النتيجة؟"}
+  E -->|"cart_empty 409"| X1["السلة فاضية"]
+  E -->|"offer_unavailable أو insufficient_stock 409"| X2["ارجع للسلة واعرض المشكلة"]
+  E -->|"address_not_found 404"| X3["اختار عنوان تاني"]
+  E -->|"201"| OK["شاشة نجاح الطلب&lt;br/&gt;orderNumber والحالة Pending"]
+  OK --> CL["السلة فضيت تلقائيًا"]
+  </pre></div>
+  <p class="note">السعر بيتثبت وقت الطلب. لو كان فيه خصم، بيتحفظ <code>originalUnitPrice</code> و<code>discountPercent</code> مع كل منتج. ومصاريف التوصيل <code>shippingCost</code> صفر لحد ما يتقرر سعرها.</p>
+</section>
+
+<section id="customer-orders">
+  <h2>5. طلبات العميل<small>/api/orders</small></h2>
+  <p>العميل بيشوف طلبه كطلب واحد وشحنة واحدة. التقسيم على الشركات داخلي ومابيظهرش له. لو شركة بلّغت إن منتج خلص أو فيه مشكلة، العميل بيختار يستنى أو يشيله.</p>
+  <div class="chart"><pre class="mermaid">
+flowchart TD
+  A["قائمة طلباتي&lt;br/&gt;GET /api/orders"] --> B["تفاصيل الطلب&lt;br/&gt;GET /api/orders/{id}"]
+  B --> C{"needsDecision = true؟"}
+  C -->|نعم| D["بانر: فيه منتج عليه مشكلة&lt;br/&gt;المنتج اللي status بتاعه ProblemReported"]
+  D --> E{"العميل اختار إيه؟"}
+  E -->|يستنى| W["POST .../items/{itemId}/decision&lt;br/&gt;decision = Wait&lt;br/&gt;المنتج يبقى CustomerWaiting"]
+  E -->|يشيله| RM["decision = Remove&lt;br/&gt;المنتج يبقى Removed والإجمالي يقل"]
+  E -->|مارّدش| WT["الطلب يفضل مستني"]
+  W --> W2{"غيّر رأيه بعدين؟"}
+  W2 -->|نعم| RM
+  C -->|لا| S{"status = Pending؟"}
+  S -->|نعم| CX["زرار إلغاء الطلب&lt;br/&gt;POST /api/orders/{id}/cancel"]
+  S -->|لا| T{"status = Shipped أو Delivered؟"}
+  T -->|نعم| TR["اعرض carrierName و trackingNumber"]
+  T -->|لا| PR["اعرض الحالة: Confirmed أو Processing&lt;br/&gt;يعني الطلب بيتجهز"]
+  RM --> ALL{"كل المنتجات اتشالت؟"}
+  ALL -->|نعم| CAN["الطلب بيتلغى تلقائيًا"]
+  ALL -->|لا| B
+  </pre></div>
+  <p class="note">الإلغاء من العميل متاح بس وهو <code>Pending</code>، يعني قبل ما الأدمن يأكد الطلب.</p>
+</section>
+
+<section id="admin-orders">
+  <h2>6. إدارة الطلبات (الأدمن)<small>/api/admin/orders · /api/admin/order-parts</small></h2>
+  <p>كل شركة بتبعت الجزء بتاعها لمخزننا، وعليه رقم فرعي زي <code>ORD-000123-A</code>. الأدمن بيستلم الأجزاء، ولما تكمل بيشحن للعميل شحنة واحدة.</p>
+  <div class="chart"><pre class="mermaid">
+flowchart TD
+  L["قائمة الطلبات&lt;br/&gt;GET /api/admin/orders&lt;br/&gt;فلاتر: status و late و from و to و search"] --> O["تفاصيل الطلب: المنتجات والأجزاء والسجل"]
+  O --> P{"status = Pending؟"}
+  P -->|نعم| CF{"الأدمن هيأكد؟"}
+  CF -->|نعم| CF1["POST .../confirm&lt;br/&gt;كل جزء بياخد dueAt =&lt;br/&gt;دلوقتي + مدة تجهيز الشركة"]
+  CF -->|لا| CA["POST .../cancel&lt;br/&gt;المخزون بيرجع"]
+  P -->|لا| PR{"Confirmed أو Processing؟"}
+  CF1 --> PR
+  PR -->|نعم| PT["قائمة الأجزاء: وصل X من Y"]
+  PT --> LT{"فيه جزء isLate؟"}
+  LT -->|نعم| LT1["اعرض متأخر بقاله قد إيه lateByHours&lt;br/&gt;والسبب delayReason&lt;br/&gt;ويقدر يكتب سبب: PUT /api/admin/order-parts/{partId}/delay"]
+  LT -->|لا| RC
+  LT1 --> RC{"الكرتونة وصلت المخزن؟"}
+  RC -->|نعم| RC1["POST /api/admin/order-parts/{partId}/receive"]
+  RC1 --> OP{"فيه منتج عليه مشكلة مفتوحة؟"}
+  OP -->|نعم| OPX["part_has_open_problems 409&lt;br/&gt;استنى قرار العميل أو الشركة"]
+  OP -->|لا| ALL{"كل الأجزاء ReceivedAtWarehouse؟"}
+  ALL -->|لا| PT
+  ALL -->|نعم| SH["POST .../ship&lt;br/&gt;carrierName و trackingNumber&lt;br/&gt;العميل بيوصله إشعار"]
+  SH --> DL{"العميل استلم ودفع؟"}
+  DL -->|نعم| DL1["POST .../deliver&lt;br/&gt;الطلب Delivered والدفع Paid"]
+  PR -->|لا| END["Shipped أو Delivered أو Cancelled&lt;br/&gt;عرض بس"]
+  </pre></div>
+  <div class="table-wrap"><table>
+    <tr><th>شاشة</th><th>API</th><th>ملاحظة</th></tr>
+    <tr><td>قائمة المتأخر</td><td><code>GET /api/admin/order-parts?late=true</code></td><td>الأكتر تأخير الأول، ومعاه السبب والشركة</td></tr>
+    <tr><td>استلام في المخزن</td><td><code>POST /api/admin/order-parts/{partId}/receive</code></td><td>بيتعمل بالرقم الفرعي المكتوب على الكرتونة</td></tr>
+    <tr><td>الشحن للعميل</td><td><code>POST /api/admin/orders/{id}/ship</code></td><td><code>409 parts_not_received</code> لو فيه جزء لسه ماوصلش</td></tr>
+  </table></div>
+</section>
+
+<section id="company-parts">
+  <h2>7. شاشة الشركة: أجزاء الطلبات<small>/api/companies/{companyId}/order-parts</small></h2>
+  <p>الشركة بتشوف منتجاتها بس في كل طلب، ومن غير أي بيانات للعميل. الطلب مابيظهرش للشركة غير بعد ما الأدمن يأكده.</p>
+  <div class="chart"><pre class="mermaid">
+flowchart TD
+  L["قائمة أجزائي&lt;br/&gt;GET .../order-parts&lt;br/&gt;late=true للمتأخر بس"] --> P["تفاصيل الجزء: الرقم الفرعي و dueAt والمنتجات"]
+  P --> AV{"كل المنتجات موجودة؟"}
+  AV -->|لا| PB["بلّغ عن مشكلة في منتج&lt;br/&gt;POST .../items/{itemId}/problem&lt;br/&gt;OutOfStock أو Damaged أو Other"]
+  PB --> CN["العميل بيوصله إشعار ويختار"]
+  CN --> BACK{"المنتج رجع متاح؟"}
+  BACK -->|نعم| RS["POST .../items/{itemId}/resolve"]
+  BACK -->|لا| WAIT["استنى، أو العميل يشيل المنتج"]
+  RS --> AV
+  AV -->|نعم| PRP["PUT .../status = Preparing&lt;br/&gt;الطلب بيبقى Processing"]
+  PRP --> LATE{"هيتأخر عن dueAt؟"}
+  LATE -->|نعم| DLY["PUT .../delay&lt;br/&gt;OutOfStock أو SupplierDelay أو CarrierDelay أو Other"]
+  LATE -->|لا| SEND
+  DLY --> SEND["PUT .../status = SentToWarehouse&lt;br/&gt;carrierName و trackingNumber للمخزن"]
+  SEND --> OPN{"فيه مشكلة مفتوحة؟"}
+  OPN -->|نعم| X["part_has_open_problems 409"]
+  OPN -->|لا| DONE["مستني الأدمن يستلمه في المخزن"]
+  </pre></div>
+  <p class="note">الشركة لازم تكتب الرقم الفرعي، زي <code>ORD-000123-A</code>، على الكرتونة. ولما الجزء يتأخر، الشركة والأدمن بيوصلهم إشعار مرة واحدة.</p>
+</section>
+
+<section id="company-offers">
+  <h2>8. شاشة الشركة: الأسعار والخصم<small>/api/companies/{companyId}/products/{productId}/offers</small></h2>
+  <p>كل شركة بتحدد السعر والمخزون بتوعها لكل Variant. والخصم إن الشركة تكتب السعر الجديد، والسيستم يحسب النسبة.</p>
+  <div class="chart"><pre class="mermaid">
+flowchart TD
+  A["منتجات الشركة&lt;br/&gt;GET .../offers"] --> B["تعديل عرض Variant&lt;br/&gt;PUT .../offers/{variantId}"]
+  B --> C["السعر price والمخزون stockQuantity: إجباري"]
+  C --> D{"فيه خصم؟"}
+  D -->|لا| SV["حفظ بدون discountPrice&lt;br/&gt;ولو كان فيه خصم قبل كده بيتشال"]
+  D -->|نعم| E["discountPrice = السعر الجديد"]
+  E --> F{"أقل من السعر وأكبر من صفر؟"}
+  F -->|لا| X1["invalid_discount_price 400"]
+  F -->|نعم| G{"ليه مدة محددة؟"}
+  G -->|لا| SV2["حفظ: الخصم شغال لحد ما يتشال"]
+  G -->|نعم| H{"تاريخ النهاية بعد البداية وفي المستقبل؟"}
+  H -->|لا| X2["invalid_discount_period أو discount_already_ended"]
+  H -->|نعم| SV3["حفظ: الخصم شغال في المدة دي بس"]
+  </pre></div>
+  <p class="note">الـ PUT بيستبدل العرض كله. عشان الخصم يفضل موجود، لازم تبعتي بياناته تاني مع كل تعديل.</p>
+</section>
+
+<section id="shein-customer">
+  <h2>9. طلبات SHEIN: العميل<small>/api/shein/requests</small></h2>
+  <p>العميل بيطلب منتج من SHEIN مش موجود في المتجر. دي قائمة منفصلة عن الطلبات العادية. والعميل مابيشوفش سعر SHEIN ولا سعر العملة.</p>
+  <div class="chart"><pre class="mermaid">
+flowchart TD
+  A["طلب جديد"] --> C["اختيار الدولة&lt;br/&gt;GET /api/shein/countries"]
+  C --> F["لينك المنتج https، ومن 1 لـ 5 صور&lt;br/&gt;المقاس واللون والكمية والملاحظات&lt;br/&gt;الاسم والموبايل"]
+  F --> S["POST /api/shein/requests&lt;br/&gt;الحالة Submitted"]
+  S --> Q{"الأدمن بعت السعر؟&lt;br/&gt;status = Quoted"}
+  Q -->|لا| CW{"العميل عايز يلغي؟"}
+  CW -->|نعم| CX["POST .../cancel"]
+  Q -->|نعم| V["اعرض unitPrice والشحن المحلي والإجمالي&lt;br/&gt;والعربون وآخر معاد quoteExpiresAt"]
+  V --> EX{"العرض لسه صالح؟"}
+  EX -->|لا| EXP["quote_expired 409&lt;br/&gt;استنى سعر جديد"]
+  EX -->|نعم| DEC{"العميل موافق؟"}
+  DEC -->|لا| RJ["POST .../reject&lt;br/&gt;Rejected"]
+  DEC -->|نعم| AC["اختيار عنوان&lt;br/&gt;POST .../accept&lt;br/&gt;Confirmed"]
+  AC --> DP{"العربون اتسجل؟"}
+  DP -->|لا| CW2{"عايز يلغي؟"}
+  CW2 -->|نعم| CX
+  DP -->|نعم| NC["الإلغاء مش متاح: deposit_paid 409"]
+  NC --> TRK["متابعة الحالة: OrderedFromShein ثم Arrived ثم Delivered&lt;br/&gt;أو Failed، والعربون Refunded"]
+  </pre></div>
+</section>
+
+<section id="shein-admin">
+  <h2>10. طلبات SHEIN: الأدمن والدفعات<small>/api/admin/shein/…</small></h2>
+  <p>الأدمن بيحدد الدول والعملات وأسعارها. بيسعّر كل طلب لوحده، وبعدين يجمّع الطلبات في دفعة. الشحن الدولي وسعر العملة بيتكتبوا مرة واحدة على الدفعة.</p>
+  <div class="chart"><pre class="mermaid">
+flowchart TD
+  CT["الدول والعملات&lt;br/&gt;/api/admin/shein/countries&lt;br/&gt;الأدمن بيحدّث السعر وقت ما يتغير"] --> L
+  L["قائمة الطلبات&lt;br/&gt;GET /api/admin/shein/requests"] --> Q["التسعير&lt;br/&gt;PUT .../{id}/quote&lt;br/&gt;سعر SHEIN وسعر العميل والشحن المحلي والعربون والصلاحية"]
+  Q --> PC{"سعر العميل أكبر من&lt;br/&gt;سعر SHEIN × سعر العملة؟"}
+  PC -->|لا| PX["price_below_cost 400 والتسعيرة مرفوضة"]
+  PC -->|نعم| WAITC["مستني العميل يوافق"]
+  WAITC --> CONF{"العميل وافق؟&lt;br/&gt;Confirmed"}
+  CONF -->|نعم| DEP["تسجيل العربون&lt;br/&gt;PUT .../{id}/deposit"]
+  DEP --> B["إنشاء دفعة&lt;br/&gt;POST /api/admin/shein/batches&lt;br/&gt;نفس الدولة بس، والعربون مدفوع"]
+  B --> BC["سعر العملة والمدفوع لـ SHEIN والشحن الدولي&lt;br/&gt;ممكن يتكتبوا بعدين: PUT .../costs"]
+  BC --> AR{"الدفعة وصلت؟"}
+  AR -->|نعم| AR1["POST .../batches/{id}/arrived&lt;br/&gt;الطلبات بتبقى Arrived"]
+  AR1 --> OK{"المنتج سليم؟"}
+  OK -->|نعم| DL["POST .../{id}/deliver&lt;br/&gt;Delivered"]
+  OK -->|لا| FL["POST .../{id}/fail&lt;br/&gt;NotArrived أو WrongOrDamaged أو BatchProblem"]
+  FL --> RF["العربون Pending ثم&lt;br/&gt;POST .../{id}/refund ثم Refunded"]
+  </pre></div>
+  <p class="note">شاشة الدفعة بتعرض <code>financials</code>: المتوقع والمدفوع والفرق بينهم، والشحن لكل قطعة، والتكلفة والإيراد، والمكسب أو الخسارة.</p>
+</section>
+
+<section id="notifications">
+  <h2>11. الإشعارات<small>/api/notifications</small></h2>
+  <p>كل المستخدمين عندهم إشعارات جوه السيستم، والفرونت بيحدّثها كل شوية لأن مفيش إرسال لحظي. العميل كمان بيوصله واتساب، بس ده لسه بيتسجل في اللوج بس.</p>
+  <div class="chart"><pre class="mermaid">
+flowchart TD
+  A["أيقونة الجرس"] --> B["GET /api/notifications/unread-count&lt;br/&gt;كل دقيقة مثلًا"]
+  B --> C{"العدد أكبر من صفر؟"}
+  C -->|نعم| D["قائمة الإشعارات&lt;br/&gt;GET /api/notifications"]
+  C -->|لا| B
+  D --> E{"نوع الإشعار؟"}
+  E -->|ItemProblem| F["افتح الطلب واطلب من العميل يختار"]
+  E -->|OrderPartLate| G["افتح الجزء المتأخر: للشركة أو الأدمن"]
+  E -->|"OrderShipped أو OrderCancelled"| H["افتح تفاصيل الطلب"]
+  F --> R["POST /api/notifications/{id}/read"]
+  G --> R
+  H --> R
+  </pre></div>
+</section>
+
+<section id="statuses">
+  <h2>12. جدول الحالات<small>enums</small></h2>
+  <div class="table-wrap"><table>
+    <tr><th>الكيان</th><th>الحالات بالترتيب</th><th>مين بيغيرها</th></tr>
+    <tr><td>الطلب</td><td><code>Pending</code> ← <code>Confirmed</code> ← <code>Processing</code> ← <code>Shipped</code> ← <code>Delivered</code>، أو <code>Cancelled</code></td><td>الأدمن، والعميل يلغي وهو Pending. وProcessing بتتعمل تلقائي</td></tr>
+    <tr><td>جزء الشركة</td><td><code>Pending</code> ← <code>Preparing</code> ← <code>SentToWarehouse</code> ← <code>ReceivedAtWarehouse</code>، أو <code>Cancelled</code></td><td>الشركة لحد الإرسال، والأدمن بيستلم</td></tr>
+    <tr><td>منتج في الطلب</td><td><code>Active</code>، <code>ProblemReported</code>، <code>CustomerWaiting</code>، <code>Removed</code></td><td>الشركة أو الأدمن بيبلّغوا، والعميل بيختار</td></tr>
+    <tr><td>الدفع</td><td><code>Pending</code> ← <code>Paid</code> بعد التسليم</td><td>تلقائي</td></tr>
+    <tr><td>طلب SHEIN</td><td><code>Submitted</code> ← <code>Quoted</code> ← <code>Confirmed</code> ← <code>OrderedFromShein</code> ← <code>Arrived</code> ← <code>Delivered</code>، أو <code>Rejected</code> أو <code>Cancelled</code> أو <code>Failed</code></td><td>العميل والأدمن</td></tr>
+    <tr><td>رد عربون SHEIN</td><td><code>Pending</code> ← <code>Refunded</code></td><td>الأدمن</td></tr>
+  </table></div>
+</section>
+
+<section id="gaps">
+  <h2>13. حاجات ناقصة لازم الفرونت يعرفها</h2>
+  <div class="note gap">مفيش Endpoint بيرجّع الشركات اللي المستخدم تبعها. <code>GET /api/auth/me</code> بيرجع الأدوار بس، فالفرونت مش هيعرف <code>companyId</code> بتاع مستخدم الشركة. محتاجين نضيف Endpoint زي <code>GET /api/me/companies</code>.</div>
+  <div class="note gap">رفع الصور مش موجود. صور طلبات SHEIN لينكات بس، ومفيش API لصور المنتجات.</div>
+  <div class="note gap">الشات على الطلبات وطلبات SHEIN لسه مااتعملش.</div>
+  <div class="note gap">مصاريف التوصيل للطلبات العادية صفر لحد ما يتقرر سعرها. ورسايل واتساب لسه مش بتتبعت.</div>
+</section>
+</main>
+</div>
+
+<!--claude-mermaid-runtime-begin:3477-->
+<style>.mermaid-diagram{margin-block:4px}.mermaid-diagram svg{display:block;margin:0 auto;max-width:100%;height:auto}</style>
+<script src="/_runtime/mermaid-11.16.1.min.js"></script>
+<script>(function(){
+var CFG={"palettes":{"light":{"surface":"#f4efe4","text":"#42392e","line":"#8a7f6d","border":"#7a6c52","bg":"#fffdf8"},"dark":{"surface":"#262b34","text":"#f2f3f5","line":"#a8adb8","border":"#9aa4b8","bg":"#1f232b"}}};
+if(typeof mermaid==='undefined')return;
+var pres=Array.prototype.slice.call(document.querySelectorAll('pre.mermaid')).filter(function(p){if(p.hasAttribute('data-claude-mermaid-claimed'))return false;p.setAttribute('data-claude-mermaid-claimed','1');return true;});
+if(!pres.length)return;
+var mq=window.matchMedia?window.matchMedia('(prefers-color-scheme: dark)'):null;
+var root=document.documentElement;
+var items=pres.map(function(pre){
+var mount=document.createElement('div');mount.className='mermaid-diagram';
+return {pre:pre,mount:mount,src:pre.textContent||''};
+});
+var seq=0;
+var renderGen=0;
+var lastKey='';
+function pageBg(fallback){
+var els=[document.body,document.documentElement];
+for(var i=0;i<els.length;i++){
+var c=els[i]&&getComputedStyle(els[i]).backgroundColor;
+if(c&&c!=='transparent'&&c!=='rgba(0, 0, 0, 0)')return c;
+}
+return fallback;
+}
+function render(){
+var theme=root.getAttribute('data-theme');
+var dark=theme==='dark'||(!!(mq&&mq.matches)&&theme!=='light');
+var pal=dark?CFG.palettes.dark:CFG.palettes.light;
+var bg=pageBg(pal.bg);
+var key=(dark?'d':'l')+'|'+bg;
+if(key===lastKey)return;
+lastKey=key;
+var gen=++renderGen;
+var font=getComputedStyle(document.body).fontFamily||'sans-serif';
+var nat={useMaxWidth:false};
+mermaid.initialize({
+startOnLoad:false,securityLevel:'strict',theme:'base',
+flowchart:nat,sequence:nat,er:nat,state:nat,class:nat,pie:nat,
+gantt:nat,journey:nat,timeline:nat,gitGraph:nat,mindmap:nat,xyChart:nat,
+quadrantChart:nat,sankey:nat,c4:nat,requirement:nat,block:nat,
+packet:nat,kanban:nat,architecture:nat,radar:nat,
+themeVariables:{background:bg,mainBkg:pal.surface,primaryColor:pal.surface,
+primaryTextColor:pal.text,lineColor:pal.line,primaryBorderColor:pal.border,
+nodeBorder:pal.border,clusterBorder:pal.border,edgeLabelBackground:bg,
+clusterBkg:'rgba(127,127,127,0.07)',titleColor:pal.text,
+darkMode:dark,rowOdd:bg,rowEven:'rgba(127,127,127,0.07)',
+attributeBackgroundColorOdd:bg,attributeBackgroundColorEven:'rgba(127,127,127,0.07)',
+fontSize:'16px',fontFamily:font},
+themeCSS:'.node rect, .node circle, .node polygon, .node path, .cluster rect { stroke-width: 2px; }'
+});
+items.forEach(function(it){
+var id='claude-mermaid-'+seq++;
+mermaid.render(id,it.src).then(function(r){
+if(gen!==renderGen)return;
+var prev=it.pre.previousElementSibling;
+if(prev&&prev.className==='mermaid-diagram'&&prev!==it.mount)return;
+it.mount.innerHTML=r.svg;
+if(!it.mount.parentNode)it.pre.parentNode.insertBefore(it.mount,it.pre);
+it.pre.style.display='none';
+},function(){
+var scratch=document.getElementById(id);
+if(scratch)scratch.parentNode.removeChild(scratch);
+scratch=document.getElementById('d'+id);
+if(scratch)scratch.parentNode.removeChild(scratch);
+if(gen!==renderGen)return;
+if(it.mount.parentNode)it.mount.parentNode.removeChild(it.mount);
+it.pre.style.display='';
+});
+});
+}
+render();
+if(mq&&mq.addEventListener)mq.addEventListener('change',render);
+if(typeof MutationObserver!=='undefined')new MutationObserver(render).observe(root,{attributes:true,attributeFilter:['data-theme']});
+})();</script>
+<!--claude-mermaid-runtime-end-->
+
+</body></html>

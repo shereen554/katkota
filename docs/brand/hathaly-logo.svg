@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260"><style>@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@500;800&amp;display=swap');.ar{font-family:Alexandria,'Segoe UI',Tahoma,sans-serif;font-weight:800}.la{font-family:Alexandria,'Segoe UI',sans-serif;font-weight:500;letter-spacing:6px}</style>
+  <rect width="720" height="260" fill="#ffffff"/>
+  <g transform="translate(450 10)"><rect width="240" height="240" rx="60" fill="#1d1b3a"/>
+    <rect x="62" y="116" width="116" height="78" rx="12" fill="#ff5a4e"/>
+    <path d="M54 100 H186 Q192 100 190 106 L184 124 H56 L50 106 Q48 100 54 100Z" fill="#d9392e"/>
+    <rect x="108" y="100" width="24" height="94" fill="#c9b6ff"/>
+    <path d="M196 42 Q122 30 120 70" fill="none" stroke="#ffe45c" stroke-width="16" stroke-linecap="round"/>
+    <path d="M100 58 L120 88 L140 58" fill="none" stroke="#ffe45c" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text class="ar" x="420" y="150" text-anchor="start" font-size="96" fill="#1d1b3a" direction="rtl">هاتهالي</text>
+  <text class="la" x="420" y="212" text-anchor="end" font-size="30" fill="#ff5a4e">HATHALY</text>
+</svg>

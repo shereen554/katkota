@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" width="600" height="460"><style>@import url('https://fonts.googleapis.com/css2?family=El+Messiri:wght@700&amp;family=Cormorant+Garamond:wght@600&amp;display=swap');</style>
+  <rect width="600" height="460" fill="#4a0f22"/>
+  <g transform="translate(250 70) scale(.833)">
+  <path d="M30 104 V52 A30 30 0 0 1 90 52 V104" fill="none" stroke="#b8935a" stroke-width="5"/>
+  <path d="M18 104 H102" stroke="#b8935a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M60 58 C61.6 70.4 62.6 71.4 75 73 C62.6 74.6 61.6 75.6 60 88 C58.4 75.6 57.4 74.6 45 73 C57.4 71.4 58.4 70.4 60 58Z" fill="#b8935a"/>
+  <path d="M78 40 C78.5 44 79 44.5 83 45 C79 45.5 78.5 46 78 50 C77.5 46 77 45.5 73 45 C77 44.5 77.5 44 78 40Z" fill="#b8935a"/></g>
+  <text x="300" y="300" text-anchor="middle" direction="rtl" font-family="'El Messiri',serif" font-weight="700" font-size="128" fill="#b8935a">رونق</text>
+  <text x="306" y="378" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-weight="600" font-size="26" letter-spacing="12" fill="#f3e7df">RAWNAQ</text>
+  <rect x="278" y="402" width="44" height="2" fill="#b8935a"/>
+</svg>

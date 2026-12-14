@@ -1,0 +1,322 @@
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="EmailRequired">
+    <value>Enter your email address.</value>
+  </data>
+  <data name="EmailInvalid">
+    <value>Enter a valid email address.</value>
+  </data>
+  <data name="PasswordRequired">
+    <value>Enter your password.</value>
+  </data>
+  <data name="NameRequired">
+    <value>Enter your full name.</value>
+  </data>
+  <data name="NameLength">
+    <value>Your name must not exceed 150 characters.</value>
+  </data>
+  <data name="EmailLength">
+    <value>Your email address must not exceed 256 characters.</value>
+  </data>
+  <data name="PasswordLength">
+    <value>Your password must be between 8 and 128 characters.</value>
+  </data>
+  <data name="PasswordComplexity">
+    <value>Your password must include an uppercase letter, a lowercase letter, and a number.</value>
+  </data>
+  <data name="ConfirmationRequired">
+    <value>Confirm your password.</value>
+  </data>
+  <data name="PasswordMismatch">
+    <value>The passwords do not match.</value>
+  </data>
+  <data name="LoginFailed">
+    <value>Unable to sign in. Check your details or try again later.</value>
+  </data>
+  <data name="RegisterFailed">
+    <value>Unable to create your account. Check your email and password requirements, or sign in if you already have an account.</value>
+  </data>
+  <data name="TryLater">
+    <value>Unable to create your account right now. Please try again later.</value>
+  </data>
+  <data name="RoleNameRequired">
+    <value>Enter the role name.</value>
+  </data>
+  <data name="RoleNameLength">
+    <value>The role name must not exceed 256 characters.</value>
+  </data>
+  <data name="RoleNotFound">
+    <value>Role not found.</value>
+  </data>
+  <data name="UserNotFound">
+    <value>User not found.</value>
+  </data>
+  <data name="SystemRoleProtected">
+    <value>The built-in Admin and Customer roles cannot be renamed or deleted.</value>
+  </data>
+  <data name="RoleInUse">
+    <value>Remove user assignments before deleting the role.</value>
+  </data>
+  <data name="LastAdminProtected">
+    <value>The last active administrator cannot be removed.</value>
+  </data>
+  <data name="DuplicateRole">
+    <value>A role with this name already exists.</value>
+  </data>
+  <data name="RoleOperationFailed">
+    <value>The operation failed. Check the input and try again.</value>
+  </data>
+  <data name="CategoryNameRequired">
+    <value>Enter the category name.</value>
+  </data>
+  <data name="CategoryNameLength">
+    <value>The category name must not exceed 200 characters.</value>
+  </data>
+  <data name="CategorySlugRequired">
+    <value>Enter the category slug.</value>
+  </data>
+  <data name="CategorySlugLength">
+    <value>The slug must not exceed 220 characters.</value>
+  </data>
+  <data name="CategorySlugInvalid">
+    <value>Use letters or numbers separated by hyphens, without spaces.</value>
+  </data>
+  <data name="CategoryImageLength">
+    <value>The image URL must not exceed 1000 characters.</value>
+  </data>
+  <data name="CategoryImageInvalid">
+    <value>Enter a valid image URL.</value>
+  </data>
+  <data name="CategoryNotFound">
+    <value>Category not found.</value>
+  </data>
+  <data name="CategorySlugDuplicate">
+    <value>This category slug is already in use.</value>
+  </data>
+  <data name="CategoryParentInvalid">
+    <value>The parent category does not exist or has been deleted.</value>
+  </data>
+  <data name="CategoryCycle">
+    <value>A category cannot be its own parent or a descendant of itself.</value>
+  </data>
+  <data name="CategoryInUse">
+    <value>Move or delete related subcategories and products before deleting this category.</value>
+  </data>
+  <data name="ProductNameRequired">
+    <value>Enter the product name.</value>
+  </data>
+  <data name="ProductNameLength">
+    <value>The product name must not exceed 250 characters.</value>
+  </data>
+  <data name="ProductSlugRequired">
+    <value>Enter the product slug.</value>
+  </data>
+  <data name="ProductSlugLength">
+    <value>The slug must not exceed 280 characters.</value>
+  </data>
+  <data name="ProductSlugInvalid">
+    <value>Use letters or numbers separated by hyphens, without spaces.</value>
+  </data>
+  <data name="ProductShortDescriptionLength">
+    <value>The short description must not exceed 1000 characters.</value>
+  </data>
+  <data name="ProductNotFound">
+    <value>Product not found.</value>
+  </data>
+  <data name="ProductSlugDuplicate">
+    <value>This product slug is already in use.</value>
+  </data>
+  <data name="ProductCategoryInvalid">
+    <value>Choose an existing, non-deleted category.</value>
+  </data>
+  <data name="ProductBrandInvalid">
+    <value>Choose an existing, non-deleted brand.</value>
+  </data>
+  <data name="ProductInUse">
+    <value>Remove related variants and images first, or deactivate the product.</value>
+  </data>
+  <data name="BrandNameRequired">
+    <value>Enter the brand name.</value>
+  </data>
+  <data name="BrandNameLength">
+    <value>The brand name must not exceed 200 characters.</value>
+  </data>
+  <data name="BrandLogoLength">
+    <value>The logo URL must not exceed 1000 characters.</value>
+  </data>
+  <data name="BrandLogoInvalid">
+    <value>Enter a valid logo URL.</value>
+  </data>
+  <data name="BrandCompanyInvalid">
+    <value>Choose an existing, non-deleted company.</value>
+  </data>
+  <data name="BrandNameDuplicate">
+    <value>This brand name is already in use.</value>
+  </data>
+  <data name="BrandNotFound">
+    <value>Brand not found.</value>
+  </data>
+  <data name="BrandInUse">
+    <value>Remove company links and related products before deleting this brand, or deactivate it.</value>
+  </data>
+  <data name="CompanyNameRequired"><value>Enter the company name.</value></data>
+  <data name="CompanyNameLength"><value>The company name must not exceed 200 characters.</value></data>
+  <data name="CompanyLogoLength"><value>The logo URL must not exceed 1000 characters.</value></data>
+  <data name="CompanyLogoInvalid"><value>Enter a valid logo URL.</value></data>
+  <data name="CompanyWebsiteLength"><value>The website URL must not exceed 500 characters.</value></data>
+  <data name="CompanyWebsiteInvalid"><value>Enter a valid website URL.</value></data>
+  <data name="CompanyNotFound"><value>Company not found.</value></data>
+  <data name="CompanyNameDuplicate"><value>This company name is already in use.</value></data>
+  <data name="CompanyInUse"><value>Move or delete related brands before deleting this company, or deactivate it.</value></data>
+  <data name="CompanyUserInvalid"><value>Choose an existing active account.</value></data>
+  <data name="CompanyUserNotFound"><value>This account is not linked to the company.</value></data>
+  <data name="CompanyVariantInvalid"><value>Choose a variant whose brand is linked to this company.</value></data>
+  <data name="CompanyOfferDuplicate"><value>An offer for this company and variant already exists.</value></data>
+  <data name="CompanyOfferNotFound"><value>Company offer not found.</value></data>
+  <data name="AttributeNameRequired"><value>Enter an attribute name.</value></data>
+  <data name="AttributeNameLength"><value>Attribute name must not exceed 100 characters.</value></data>
+  <data name="AttributeDisplayNameLength"><value>Display name must not exceed 150 characters.</value></data>
+  <data name="AttributeNotFound"><value>Attribute not found.</value></data>
+  <data name="AttributeDuplicate"><value>This attribute name is already in use.</value></data>
+  <data name="AttributeInUse"><value>Delete its values before deleting this attribute.</value></data>
+  <data name="ValueRequired"><value>Enter a value.</value></data>
+  <data name="ValueLength"><value>Value must not exceed 150 characters.</value></data>
+  <data name="SortOrderInvalid"><value>Sort order must be zero or greater.</value></data>
+  <data name="ValueNotFound"><value>Attribute value not found.</value></data>
+  <data name="ValueDuplicate"><value>This value already exists for the attribute.</value></data>
+  <data name="ValueInUse"><value>This value is used by a product variant.</value></data>
+  <data name="SkuRequired"><value>Enter an SKU.</value></data>
+  <data name="SkuLength"><value>SKU must not exceed 100 characters.</value></data>
+  <data name="BarcodeLength"><value>Barcode must not exceed 100 characters.</value></data>
+  <data name="PriceInvalid"><value>Price must be zero or greater.</value></data>
+  <data name="StockInvalid"><value>Stock must be zero or greater.</value></data>
+  <data name="VariantOptionsInvalid"><value>Choose valid values from distinct active attributes, without duplicates.</value></data>
+  <data name="VariantNotFound"><value>Product variant not found.</value></data>
+  <data name="VariantDuplicate"><value>SKU, barcode, or this combination of options is already in use.</value></data>
+  <data name="VariantInUse"><value>This variant is used by a cart, order, or image.</value></data>
+  <data name="CartOfferRequired"><value>Choose a product variant and a company offer.</value></data>
+  <data name="CartQuantityInvalid"><value>Quantity must be greater than zero.</value></data>
+  <data name="CartOfferUnavailable"><value>This company offer is not available for purchase.</value></data>
+  <data name="CartInsufficientStock"><value>The requested quantity is more than the available stock.</value></data>
+  <data name="CartItemNotFound"><value>Cart item not found.</value></data>
+  <data name="CartConflict"><value>The cart was changed at the same time. Try again.</value></data>
+  <data name="AddressRequiredFields"><value>Enter full name, phone, country, city and street.</value></data>
+  <data name="AddressTitleLength"><value>Address title must not exceed 100 characters.</value></data>
+  <data name="AddressFullNameLength"><value>Full name must not exceed 200 characters.</value></data>
+  <data name="AddressPhoneInvalid"><value>Enter a valid phone number (7 to 30 digits, optional leading +).</value></data>
+  <data name="AddressFieldLength"><value>An address field is longer than allowed.</value></data>
+  <data name="AddressStreetLength"><value>Street must not exceed 250 characters.</value></data>
+  <data name="AddressNotFound"><value>Address not found.</value></data>
+  <data name="SheinPriceInvalid"><value>The final price must be greater than zero.</value></data>
+  <data name="SheinDepositRequired"><value>Enter the required deposit amount.</value></data>
+  <data name="SheinDepositInvalid"><value>The deposit must be greater than zero, not above the final price, and have at most 2 decimal places.</value></data>
+  <data name="SheinDepositIsCalculated"><value>The deposit is calculated automatically from the configured percentage; do not send an amount.</value></data>
+  <data name="DiscountPriceRequired"><value>Enter the discounted price when sending discount dates.</value></data>
+  <data name="DiscountPriceInvalid"><value>The discounted price must be greater than zero, lower than the price, and have at most 2 decimal places.</value></data>
+  <data name="DiscountPeriodInvalid"><value>The discount end date must be after its start date.</value></data>
+  <data name="DiscountAlreadyEnded"><value>The discount end date must be in the future.</value></data>
+  <data name="SheinCountryNotFound"><value>SHEIN country not found.</value></data>
+  <data name="SheinCountryInvalid"><value>Enter a country name (up to 100 characters), a 3-letter currency code and an exchange rate greater than zero (up to 6 decimals).</value></data>
+  <data name="SheinCountryDuplicate"><value>A SHEIN country with this name already exists.</value></data>
+  <data name="SheinCountryUnavailable"><value>This SHEIN country is not available.</value></data>
+  <data name="SheinRequestInvalid"><value>Check the request data: quantity 1-1000, contact name and phone are required, size and color up to 50 characters, notes up to 1000.</value></data>
+  <data name="SheinProductUrlInvalid"><value>Enter a valid https product link.</value></data>
+  <data name="SheinImagesInvalid"><value>Add 1 to 5 valid https image links.</value></data>
+  <data name="SheinRequestNotFound"><value>SHEIN request not found.</value></data>
+  <data name="SheinInvalidStatus"><value>This action is not allowed in the request's current status.</value></data>
+  <data name="SheinQuoteInvalid"><value>Prices must be greater than zero with at most 2 decimals, the local shipping fee cannot be negative, and the quote expiry must be in the future.</value></data>
+  <data name="SheinPriceBelowCost"><value>The Customer price must be greater than the SHEIN price converted with the current exchange rate.</value></data>
+  <data name="SheinQuoteExpired"><value>This quote has expired. Ask for a new quote.</value></data>
+  <data name="SheinDepositPaymentInvalid"><value>The paid deposit must be greater than zero, not above the total, with at most 2 decimals, and not dated in the future.</value></data>
+  <data name="SheinDepositAlreadyPaid"><value>A deposit was already recorded for this request, so it cannot be cancelled here.</value></data>
+  <data name="SheinFailureInvalid"><value>Choose a failure reason: NotArrived, WrongOrDamaged or BatchProblem.</value></data>
+  <data name="SheinRefundNotPending"><value>There is no pending deposit refund for this request.</value></data>
+  <data name="SheinRefundInvalid"><value>The refund date cannot be in the future.</value></data>
+  <data name="SheinBatchNotFound"><value>SHEIN batch not found.</value></data>
+  <data name="SheinBatchInvalid"><value>Check the batch data: at least one request, dates not in the future, exchange rate greater than zero, costs not negative with at most 2 decimals.</value></data>
+  <data name="SheinBatchMixedCountries"><value>All requests in a batch must be from the same SHEIN country.</value></data>
+  <data name="SheinBatchRequestNotEligible"><value>Every request must be Confirmed, have its deposit paid, and not be in another batch.</value></data>
+  <data name="SheinBatchAlreadyArrived"><value>This batch's arrival was already recorded.</value></data>
+  <data name="OrderNotFound"><value>Order not found.</value></data>
+  <data name="OrderPartNotFound"><value>Order part not found.</value></data>
+  <data name="OrderItemNotFound"><value>Order item not found.</value></data>
+  <data name="OrderInvalidStatus"><value>This action is not allowed in the order's current status.</value></data>
+  <data name="OrderCartEmpty"><value>Your cart is empty.</value></data>
+  <data name="OrderPartsNotReceived"><value>All Company parts must be received at the warehouse before shipping.</value></data>
+  <data name="OrderPartHasOpenProblems"><value>An item in this part has an unresolved problem.</value></data>
+  <data name="OrderPartStatusInvalid"><value>Choose Preparing or SentToWarehouse.</value></data>
+  <data name="OrderDelayInvalid"><value>Choose a delay reason; Other needs a note.</value></data>
+  <data name="OrderItemProblemInvalid"><value>Choose a problem type; Other needs a note.</value></data>
+  <data name="OrderDecisionInvalid"><value>Choose Wait or Remove.</value></data>
+  <data name="OrderNotesLength"><value>Notes can be up to 1000 characters.</value></data>
+  <data name="OrderShippingFieldLength"><value>Carrier name and tracking number can be up to 200 characters.</value></data>
+  <data name="NotificationNotFound"><value>Notification not found.</value></data>
+  <data name="NotificationItemProblem"><value>There is a problem with {0} in order {1}. Please choose to wait for it or remove it.</value></data>
+  <data name="NotificationPartLate"><value>Order part {0} is late.</value></data>
+  <data name="NotificationOrderShipped"><value>Your order {0} has been shipped.</value></data>
+  <data name="NotificationOrderCancelled"><value>Your order {0} has been cancelled.</value></data>
+  <data name="CompanyPreparationDaysInvalid"><value>Preparation days must be between 0 and 60.</value></data>
+  <data name="DeliveryZoneNotFound"><value>Governorate not found.</value></data>
+  <data name="DeliveryZoneInvalid"><value>Enter a governorate name (up to 100 characters) and a fee of 0 or more with at most 2 decimals.</value></data>
+  <data name="DeliveryZoneDuplicate"><value>A governorate with this name already exists.</value></data>
+  <data name="DeliverySettingsInvalid"><value>The free-delivery threshold must be greater than zero with at most 2 decimals, or empty to switch it off.</value></data>
+  <data name="AddressDeliveryZoneInvalid"><value>Choose an available governorate.</value></data>
+  <data name="AddressDeliveryZoneRequired"><value>This address needs an available governorate before checkout. Edit the address and choose one.</value></data>
+  <data name="ChatMessageInvalid"><value>Write a message (up to 2000 characters) or add an image link.</value></data>
+  <data name="ChatImageUrlInvalid"><value>The image link must be a valid https link.</value></data>
+  <data name="ChatConversationClosed"><value>This conversation is closed.</value></data>
+  <data name="ChatConversationNotFound"><value>Conversation not found.</value></data>
+  <data name="ChatConflict"><value>The message was not sent. Please try again.</value></data>
+  <data name="NotificationNewMessage"><value>New message about {0}.</value></data>
+  <data name="TooManyRequests"><value>Too many requests. Try again in {0} minute(s).</value></data>
+  <data name="LoginBlocked"><value>Too many wrong attempts. Try again in {0} minute(s).</value></data>
+  <data name="RateLimitsInvalid"><value>Check the limits: login failures 1-100, minutes 1-1440, other limits 1-10000.</value></data>
+  <data name="ConcurrentUpdate"><value>This was changed by someone else at the same time. Reload and try again.</value></data>
+  <data name="Unauthorized"><value>Please sign in again: the access token is missing, invalid or expired.</value></data>
+  <data name="Forbidden"><value>You do not have permission to do this.</value></data>
+  <data name="NotFound"><value>This address does not exist in the API.</value></data>
+  <data name="MethodNotAllowed"><value>This HTTP method is not allowed for this address.</value></data>
+  <data name="UnsupportedMediaType"><value>Send the request body as JSON (Content-Type: application/json).</value></data>
+  <data name="ServerError"><value>Something went wrong on our side. Try again; if it keeps happening, send the traceId to support.</value></data>
+  <data name="RequestFailed"><value>The request could not be completed.</value></data>
+  <data name="ValidationFailed"><value>Some fields are not valid. Check the errors list.</value></data>
+  <data name="InvalidRequest"><value>The request is not valid.</value></data>
+  <data name="RequestBodyRequired"><value>The request body is required.</value></data>
+  <data name="InvalidJson"><value>The request body is not valid JSON.</value></data>
+  <data name="InvalidFieldFormat"><value>This value has the wrong type or format.</value></data>
+  <data name="InvalidEnumValue"><value>Use one of: {0}.</value></data>
+  <data name="InvalidFieldValue"><value>The value '{0}' is not valid.</value></data>
+  <data name="FieldMustBeNumber"><value>This field must be a number.</value></data>
+  <data name="FieldRequired"><value>This field is required.</value></data>
+  <data name="InvalidPagination"><value>page must be 1 or more and pageSize (or take) between 1 and 100.</value></data>
+  <data name="InvalidFilter"><value>Filter IDs must be greater than zero.</value></data>
+  <data name="RefreshTokenInvalid"><value>The refresh token is invalid or expired. Please sign in again.</value></data>
+  <data name="DescriptionLength"><value>The description can be up to 4000 characters.</value></data>
+  <data name="ProductNotReady"><value>The product cannot be published yet.</value></data>
+  <data name="ProductNotReadyInactive"><value>The product is inactive.</value></data>
+  <data name="ProductNotReadyCategory"><value>The product's Category is inactive or missing.</value></data>
+  <data name="ProductNotReadyBrand"><value>The product's Brand is inactive.</value></data>
+  <data name="ProductNotReadyVariant"><value>The product needs at least one active variant.</value></data>
+  <data name="ProductImageNotFound"><value>Product image not found.</value></data>
+  <data name="ImageUrlInvalid"><value>The image URL must be a valid https:// link.</value></data>
+  <data name="ImageVariantInvalid"><value>The variant does not belong to this product.</value></data>
+  <data name="ImageUrlRequired"><value>The image URL is required.</value></data>
+  <data name="ImageUrlLength"><value>The image URL can be up to 1000 characters.</value></data>
+  <data name="ImageAltTextLength"><value>The image description can be up to 300 characters.</value></data>
+  <data name="ImageSortOrderInvalid"><value>The sort order must be between 0 and 10000.</value></data>
+  <data name="InvalidPriceRange"><value>The minimum price cannot be greater than the maximum price.</value></data>
+  <data name="InvalidSearch"><value>The search text can be up to 100 characters.</value></data>
+  <data name="InvalidSort"><value>Unknown sort. Use relevance, name, price_asc, price_desc or newest.</value></data>
+  <data name="ResetCodeInvalid"><value>The code is wrong or has expired. Request a new code and try again.</value></data>
+  <data name="ResetCodeRequired"><value>The code is required.</value></data>
+  <data name="ResetCodeFormat"><value>The code is 6 digits.</value></data>
+  <data name="PasswordResetFailed"><value>The password could not be changed. Choose a different password and try again.</value></data>
+  <data name="ImageRequired"><value>Choose an image file to upload.</value></data>
+  <data name="ImageTooLarge"><value>The image can be up to 5 MB.</value></data>
+  <data name="ImageTypeInvalid"><value>Upload a JPEG, PNG or WebP image.</value></data>
+</root>

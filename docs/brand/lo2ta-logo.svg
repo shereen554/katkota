@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260"><style>@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@500;800&amp;display=swap');.ar{font-family:Alexandria,'Segoe UI',Tahoma,sans-serif;font-weight:800}.la{font-family:Alexandria,'Segoe UI',sans-serif;font-weight:500;letter-spacing:6px}</style>
+  <rect width="720" height="260" fill="#ffffff"/>
+  <g transform="translate(450 10)"><rect width="240" height="240" rx="60" fill="#ff5a4e"/>
+    <g fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M52 92 V64 Q52 52 64 52 H92"/><path d="M148 52 H176 Q188 52 188 64 V92"/>
+      <path d="M188 148 V176 Q188 188 176 188 H148"/><path d="M92 188 H64 Q52 188 52 176 V148"/></g>
+    <path d="M120 74 C126.9 113.1 126.9 113.1 166 120 C126.9 126.9 126.9 126.9 120 166 C113.1 126.9 113.1 126.9 74 120 C113.1 113.1 113.1 113.1 120 74Z" fill="#ffe45c"/><path d="M160 71 C161.95 82.05 161.95 82.05 173 84 C161.95 85.95 161.95 85.95 160 97 C158.05 85.95 158.05 85.95 147 84 C158.05 82.05 158.05 82.05 160 71Z" fill="#ffffff"/></g>
+  <text class="ar" x="420" y="150" text-anchor="start" font-size="96" fill="#1d1b3a" direction="rtl">لقطة</text>
+  <text class="la" x="420" y="212" text-anchor="end" font-size="30" fill="#ff5a4e">LO2TA</text>
+</svg>

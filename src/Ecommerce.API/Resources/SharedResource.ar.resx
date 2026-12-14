@@ -1,0 +1,322 @@
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="EmailRequired">
+    <value>أدخل البريد الإلكتروني.</value>
+  </data>
+  <data name="EmailInvalid">
+    <value>أدخل بريدًا إلكترونيًا صحيحًا.</value>
+  </data>
+  <data name="PasswordRequired">
+    <value>أدخل كلمة المرور.</value>
+  </data>
+  <data name="NameRequired">
+    <value>أدخل الاسم بالكامل.</value>
+  </data>
+  <data name="NameLength">
+    <value>الاسم يجب ألا يتجاوز 150 حرفًا.</value>
+  </data>
+  <data name="EmailLength">
+    <value>البريد الإلكتروني يجب ألا يتجاوز 256 حرفًا.</value>
+  </data>
+  <data name="PasswordLength">
+    <value>كلمة المرور يجب أن تكون بين 8 و128 حرفًا.</value>
+  </data>
+  <data name="PasswordComplexity">
+    <value>كلمة المرور يجب أن تشمل حرفًا إنجليزيًا كبيرًا وآخر صغيرًا ورقمًا.</value>
+  </data>
+  <data name="ConfirmationRequired">
+    <value>أكّد كلمة المرور.</value>
+  </data>
+  <data name="PasswordMismatch">
+    <value>كلمتا المرور غير متطابقتين.</value>
+  </data>
+  <data name="LoginFailed">
+    <value>تعذر تسجيل الدخول. تأكد من بياناتك أو حاول مرة أخرى لاحقًا.</value>
+  </data>
+  <data name="RegisterFailed">
+    <value>تعذر إنشاء الحساب. تأكد من صحة البريد الإلكتروني ومتطلبات كلمة المرور، أو سجّل الدخول إذا كان لديك حساب.</value>
+  </data>
+  <data name="TryLater">
+    <value>تعذر إنشاء الحساب الآن. حاول مرة أخرى لاحقًا.</value>
+  </data>
+  <data name="RoleNameRequired">
+    <value>أدخل اسم الدور.</value>
+  </data>
+  <data name="RoleNameLength">
+    <value>اسم الدور يجب ألا يتجاوز 256 حرفًا.</value>
+  </data>
+  <data name="RoleNotFound">
+    <value>الدور غير موجود.</value>
+  </data>
+  <data name="UserNotFound">
+    <value>المستخدم غير موجود.</value>
+  </data>
+  <data name="SystemRoleProtected">
+    <value>لا يمكن تعديل أو حذف دور Admin أو Customer الأساسي.</value>
+  </data>
+  <data name="RoleInUse">
+    <value>أزل تعيينات المستخدمين قبل حذف الدور.</value>
+  </data>
+  <data name="LastAdminProtected">
+    <value>لا يمكن إزالة آخر مسؤول نشط.</value>
+  </data>
+  <data name="DuplicateRole">
+    <value>يوجد دور بهذا الاسم بالفعل.</value>
+  </data>
+  <data name="RoleOperationFailed">
+    <value>تعذر تنفيذ العملية. تحقق من البيانات وحاول مرة أخرى.</value>
+  </data>
+  <data name="CategoryNameRequired">
+    <value>أدخل اسم التصنيف.</value>
+  </data>
+  <data name="CategoryNameLength">
+    <value>اسم التصنيف يجب ألا يتجاوز 200 حرف.</value>
+  </data>
+  <data name="CategorySlugRequired">
+    <value>أدخل رابط التصنيف المختصر.</value>
+  </data>
+  <data name="CategorySlugLength">
+    <value>رابط التصنيف يجب ألا يتجاوز 220 حرفًا.</value>
+  </data>
+  <data name="CategorySlugInvalid">
+    <value>استخدم حروفًا أو أرقامًا مفصولة بشرطات بدون مسافات.</value>
+  </data>
+  <data name="CategoryImageLength">
+    <value>رابط الصورة يجب ألا يتجاوز 1000 حرف.</value>
+  </data>
+  <data name="CategoryImageInvalid">
+    <value>أدخل رابط صورة صحيحًا.</value>
+  </data>
+  <data name="CategoryNotFound">
+    <value>التصنيف غير موجود.</value>
+  </data>
+  <data name="CategorySlugDuplicate">
+    <value>رابط التصنيف مستخدم بالفعل.</value>
+  </data>
+  <data name="CategoryParentInvalid">
+    <value>التصنيف الأب غير موجود أو محذوف.</value>
+  </data>
+  <data name="CategoryCycle">
+    <value>لا يمكن جعل التصنيف تابعًا لنفسه أو لأحد تصنيفاته الفرعية.</value>
+  </data>
+  <data name="CategoryInUse">
+    <value>انقل أو احذف التصنيفات الفرعية والمنتجات المرتبطة قبل حذف التصنيف.</value>
+  </data>
+  <data name="ProductNameRequired">
+    <value>أدخل اسم المنتج.</value>
+  </data>
+  <data name="ProductNameLength">
+    <value>اسم المنتج يجب ألا يتجاوز 250 حرفًا.</value>
+  </data>
+  <data name="ProductSlugRequired">
+    <value>أدخل رابط المنتج المختصر.</value>
+  </data>
+  <data name="ProductSlugLength">
+    <value>رابط المنتج يجب ألا يتجاوز 280 حرفًا.</value>
+  </data>
+  <data name="ProductSlugInvalid">
+    <value>استخدم حروفًا أو أرقامًا مفصولة بشرطات بدون مسافات.</value>
+  </data>
+  <data name="ProductShortDescriptionLength">
+    <value>الوصف المختصر يجب ألا يتجاوز 1000 حرف.</value>
+  </data>
+  <data name="ProductNotFound">
+    <value>المنتج غير موجود.</value>
+  </data>
+  <data name="ProductSlugDuplicate">
+    <value>رابط المنتج مستخدم بالفعل.</value>
+  </data>
+  <data name="ProductCategoryInvalid">
+    <value>اختر تصنيفًا موجودًا وغير محذوف.</value>
+  </data>
+  <data name="ProductBrandInvalid">
+    <value>اختر علامة تجارية موجودة وغير محذوفة.</value>
+  </data>
+  <data name="ProductInUse">
+    <value>احذف متغيرات المنتج والصور المرتبطة أولًا أو عطّل المنتج.</value>
+  </data>
+  <data name="BrandNameRequired">
+    <value>أدخل اسم العلامة التجارية.</value>
+  </data>
+  <data name="BrandNameLength">
+    <value>اسم العلامة التجارية يجب ألا يتجاوز 200 حرف.</value>
+  </data>
+  <data name="BrandLogoLength">
+    <value>رابط الشعار يجب ألا يتجاوز 1000 حرف.</value>
+  </data>
+  <data name="BrandLogoInvalid">
+    <value>أدخل رابط شعار صحيحًا.</value>
+  </data>
+  <data name="BrandCompanyInvalid">
+    <value>اختر شركة موجودة وغير محذوفة.</value>
+  </data>
+  <data name="BrandNameDuplicate">
+    <value>اسم العلامة التجارية مستخدم بالفعل.</value>
+  </data>
+  <data name="BrandNotFound">
+    <value>العلامة التجارية غير موجودة.</value>
+  </data>
+  <data name="BrandInUse">
+    <value>أزل ارتباط الشركات والمنتجات قبل حذف العلامة التجارية، أو عطّلها.</value>
+  </data>
+  <data name="CompanyNameRequired"><value>أدخل اسم الشركة.</value></data>
+  <data name="CompanyNameLength"><value>اسم الشركة يجب ألا يتجاوز 200 حرف.</value></data>
+  <data name="CompanyLogoLength"><value>رابط الشعار يجب ألا يتجاوز 1000 حرف.</value></data>
+  <data name="CompanyLogoInvalid"><value>أدخل رابط شعار صحيحًا.</value></data>
+  <data name="CompanyWebsiteLength"><value>رابط الموقع يجب ألا يتجاوز 500 حرف.</value></data>
+  <data name="CompanyWebsiteInvalid"><value>أدخل رابط موقع صحيحًا.</value></data>
+  <data name="CompanyNotFound"><value>الشركة غير موجودة.</value></data>
+  <data name="CompanyNameDuplicate"><value>اسم الشركة مستخدم بالفعل.</value></data>
+  <data name="CompanyInUse"><value>انقل أو احذف العلامات التجارية المرتبطة قبل حذف الشركة، أو عطّلها.</value></data>
+  <data name="CompanyUserInvalid"><value>اختر حسابًا موجودًا ونشطًا.</value></data>
+  <data name="CompanyUserNotFound"><value>هذا الحساب غير مرتبط بالشركة.</value></data>
+  <data name="CompanyVariantInvalid"><value>اختر نسخة منتج علامتها التجارية مرتبطة بهذه الشركة.</value></data>
+  <data name="CompanyOfferDuplicate"><value>يوجد عرض بالفعل لهذه الشركة ونسخة المنتج.</value></data>
+  <data name="CompanyOfferNotFound"><value>عرض الشركة غير موجود.</value></data>
+  <data name="AttributeNameRequired"><value>أدخل اسم الاختيار.</value></data>
+  <data name="AttributeNameLength"><value>اسم الاختيار يجب ألا يتجاوز 100 حرف.</value></data>
+  <data name="AttributeDisplayNameLength"><value>الاسم الظاهر يجب ألا يتجاوز 150 حرفًا.</value></data>
+  <data name="AttributeNotFound"><value>الاختيار غير موجود.</value></data>
+  <data name="AttributeDuplicate"><value>اسم الاختيار مستخدم بالفعل.</value></data>
+  <data name="AttributeInUse"><value>احذف قيم الاختيار أولًا.</value></data>
+  <data name="ValueRequired"><value>أدخل قيمة الاختيار.</value></data>
+  <data name="ValueLength"><value>قيمة الاختيار يجب ألا تتجاوز 150 حرفًا.</value></data>
+  <data name="SortOrderInvalid"><value>ترتيب العرض يجب ألا يكون سالبًا.</value></data>
+  <data name="ValueNotFound"><value>قيمة الاختيار غير موجودة.</value></data>
+  <data name="ValueDuplicate"><value>هذه القيمة موجودة بالفعل داخل الاختيار.</value></data>
+  <data name="ValueInUse"><value>هذه القيمة مستخدمة في نسخة منتج.</value></data>
+  <data name="SkuRequired"><value>أدخل رمز النسخة.</value></data>
+  <data name="SkuLength"><value>رمز النسخة يجب ألا يتجاوز 100 حرف.</value></data>
+  <data name="BarcodeLength"><value>الباركود يجب ألا يتجاوز 100 حرف.</value></data>
+  <data name="PriceInvalid"><value>السعر يجب ألا يكون سالبًا.</value></data>
+  <data name="StockInvalid"><value>المخزون يجب ألا يكون سالبًا.</value></data>
+  <data name="VariantOptionsInvalid"><value>اختر قيمًا صحيحة من اختيارات نشطة ومختلفة دون تكرار.</value></data>
+  <data name="VariantNotFound"><value>نسخة المنتج غير موجودة.</value></data>
+  <data name="VariantDuplicate"><value>رمز النسخة أو الباركود أو تركيبة الاختيارات مستخدمة بالفعل.</value></data>
+  <data name="VariantInUse"><value>نسخة المنتج مرتبطة بسلة أو طلب أو صورة.</value></data>
+  <data name="CartOfferRequired"><value>اختر نسخة المنتج وعرض الشركة.</value></data>
+  <data name="CartQuantityInvalid"><value>يجب أن تكون الكمية أكبر من صفر.</value></data>
+  <data name="CartOfferUnavailable"><value>عرض الشركة هذا غير متاح للشراء.</value></data>
+  <data name="CartInsufficientStock"><value>الكمية المطلوبة أكبر من المخزون المتاح.</value></data>
+  <data name="CartItemNotFound"><value>عنصر السلة غير موجود.</value></data>
+  <data name="CartConflict"><value>تم تعديل السلة في نفس الوقت. حاول مرة أخرى.</value></data>
+  <data name="AddressRequiredFields"><value>أدخل الاسم الكامل ورقم الهاتف والدولة والمدينة والشارع.</value></data>
+  <data name="AddressTitleLength"><value>يجب ألا يتجاوز اسم العنوان 100 حرف.</value></data>
+  <data name="AddressFullNameLength"><value>يجب ألا يتجاوز الاسم الكامل 200 حرف.</value></data>
+  <data name="AddressPhoneInvalid"><value>أدخل رقم هاتف صحيحًا (من 7 إلى 30 رقمًا، ويمكن أن يبدأ بـ +).</value></data>
+  <data name="AddressFieldLength"><value>أحد حقول العنوان أطول من المسموح.</value></data>
+  <data name="AddressStreetLength"><value>يجب ألا يتجاوز اسم الشارع 250 حرفًا.</value></data>
+  <data name="AddressNotFound"><value>العنوان غير موجود.</value></data>
+  <data name="SheinPriceInvalid"><value>يجب أن يكون السعر النهائي أكبر من صفر.</value></data>
+  <data name="SheinDepositRequired"><value>أدخل قيمة العربون المطلوب.</value></data>
+  <data name="SheinDepositInvalid"><value>يجب أن يكون العربون أكبر من صفر، ولا يتجاوز السعر النهائي، وبحد أقصى رقمين عشريين.</value></data>
+  <data name="SheinDepositIsCalculated"><value>العربون يُحسب تلقائيًا من النسبة المحددة في الإعدادات؛ لا ترسل قيمة.</value></data>
+  <data name="DiscountPriceRequired"><value>أدخل السعر بعد الخصم عند إرسال تواريخ الخصم.</value></data>
+  <data name="DiscountPriceInvalid"><value>السعر بعد الخصم يجب أن يكون أكبر من صفر وأقل من السعر، وبحد أقصى رقمين عشريين.</value></data>
+  <data name="DiscountPeriodInvalid"><value>تاريخ نهاية الخصم يجب أن يكون بعد تاريخ بدايته.</value></data>
+  <data name="DiscountAlreadyEnded"><value>تاريخ نهاية الخصم يجب أن يكون في المستقبل.</value></data>
+  <data name="SheinCountryNotFound"><value>دولة SHEIN غير موجودة.</value></data>
+  <data name="SheinCountryInvalid"><value>أدخل اسم الدولة (حتى 100 حرف)، وكود عملة من 3 حروف، وسعر صرف أكبر من صفر (حتى 6 أرقام عشرية).</value></data>
+  <data name="SheinCountryDuplicate"><value>توجد دولة SHEIN بنفس الاسم بالفعل.</value></data>
+  <data name="SheinCountryUnavailable"><value>دولة SHEIN هذه غير متاحة.</value></data>
+  <data name="SheinRequestInvalid"><value>راجع بيانات الطلب: الكمية من 1 إلى 1000، والاسم ورقم الموبايل إجباريان، والمقاس واللون حتى 50 حرفًا، والملاحظات حتى 1000.</value></data>
+  <data name="SheinProductUrlInvalid"><value>أدخل لينك منتج صحيح يبدأ بـ https.</value></data>
+  <data name="SheinImagesInvalid"><value>أضف من 1 إلى 5 لينكات صور صحيحة تبدأ بـ https.</value></data>
+  <data name="SheinRequestNotFound"><value>طلب SHEIN غير موجود.</value></data>
+  <data name="SheinInvalidStatus"><value>هذا الإجراء غير مسموح في حالة الطلب الحالية.</value></data>
+  <data name="SheinQuoteInvalid"><value>الأسعار لازم تكون أكبر من صفر وبحد أقصى رقمين عشريين، ومصاريف الشحن المحلي لا تكون سالبة، وتاريخ انتهاء العرض لازم يكون في المستقبل.</value></data>
+  <data name="SheinPriceBelowCost"><value>سعر العميل لازم يكون أكبر من سعر SHEIN بعد تحويله بسعر العملة الحالي.</value></data>
+  <data name="SheinQuoteExpired"><value>عرض السعر انتهت صلاحيته. اطلب عرض سعر جديد.</value></data>
+  <data name="SheinDepositPaymentInvalid"><value>العربون المدفوع لازم يكون أكبر من صفر، ولا يزيد عن الإجمالي، وبحد أقصى رقمين عشريين، وتاريخه مش في المستقبل.</value></data>
+  <data name="SheinDepositAlreadyPaid"><value>تم تسجيل عربون لهذا الطلب، فلا يمكن إلغاؤه من هنا.</value></data>
+  <data name="SheinFailureInvalid"><value>اختر سبب الفشل: NotArrived أو WrongOrDamaged أو BatchProblem.</value></data>
+  <data name="SheinRefundNotPending"><value>لا يوجد رد عربون معلّق لهذا الطلب.</value></data>
+  <data name="SheinRefundInvalid"><value>تاريخ رد العربون لا يمكن أن يكون في المستقبل.</value></data>
+  <data name="SheinBatchNotFound"><value>دفعة SHEIN غير موجودة.</value></data>
+  <data name="SheinBatchInvalid"><value>راجع بيانات الدفعة: طلب واحد على الأقل، والتواريخ مش في المستقبل، وسعر الصرف أكبر من صفر، والتكاليف مش سالبة وبحد أقصى رقمين عشريين.</value></data>
+  <data name="SheinBatchMixedCountries"><value>كل الطلبات في الدفعة لازم تكون من نفس دولة SHEIN.</value></data>
+  <data name="SheinBatchRequestNotEligible"><value>كل طلب لازم يكون Confirmed، ومدفوع عربونه، ومش موجود في دفعة تانية.</value></data>
+  <data name="SheinBatchAlreadyArrived"><value>تم تسجيل وصول هذه الدفعة بالفعل.</value></data>
+  <data name="OrderNotFound"><value>الطلب غير موجود.</value></data>
+  <data name="OrderPartNotFound"><value>جزء الطلب غير موجود.</value></data>
+  <data name="OrderItemNotFound"><value>المنتج غير موجود في الطلب.</value></data>
+  <data name="OrderInvalidStatus"><value>هذا الإجراء غير مسموح في حالة الطلب الحالية.</value></data>
+  <data name="OrderCartEmpty"><value>السلة فاضية.</value></data>
+  <data name="OrderPartsNotReceived"><value>لازم كل أجزاء الشركات توصل المخزن قبل الشحن.</value></data>
+  <data name="OrderPartHasOpenProblems"><value>فيه منتج في الجزء ده عليه مشكلة لسه ما اتحلتش.</value></data>
+  <data name="OrderPartStatusInvalid"><value>اختر Preparing أو SentToWarehouse.</value></data>
+  <data name="OrderDelayInvalid"><value>اختر سبب التأخير؛ واختيار Other محتاج ملاحظة.</value></data>
+  <data name="OrderItemProblemInvalid"><value>اختر نوع المشكلة؛ واختيار Other محتاج ملاحظة.</value></data>
+  <data name="OrderDecisionInvalid"><value>اختر Wait أو Remove.</value></data>
+  <data name="OrderNotesLength"><value>الملاحظات بحد أقصى 1000 حرف.</value></data>
+  <data name="OrderShippingFieldLength"><value>اسم شركة الشحن ورقم الشحنة بحد أقصى 200 حرف.</value></data>
+  <data name="NotificationNotFound"><value>الإشعار غير موجود.</value></data>
+  <data name="NotificationItemProblem"><value>فيه مشكلة في {0} في الطلب {1}. من فضلك اختار تستنى ولا تشيله.</value></data>
+  <data name="NotificationPartLate"><value>جزء الطلب {0} متأخر.</value></data>
+  <data name="NotificationOrderShipped"><value>طلبك {0} اتشحن.</value></data>
+  <data name="NotificationOrderCancelled"><value>طلبك {0} اتلغى.</value></data>
+  <data name="CompanyPreparationDaysInvalid"><value>مدة التجهيز لازم تكون من 0 لـ 60 يوم.</value></data>
+  <data name="DeliveryZoneNotFound"><value>المحافظة غير موجودة.</value></data>
+  <data name="DeliveryZoneInvalid"><value>أدخل اسم المحافظة (حتى 100 حرف) ومصاريف توصيل 0 أو أكتر وبحد أقصى رقمين عشريين.</value></data>
+  <data name="DeliveryZoneDuplicate"><value>فيه محافظة بنفس الاسم بالفعل.</value></data>
+  <data name="DeliverySettingsInvalid"><value>الحد الأدنى للتوصيل المجاني لازم يكون أكبر من صفر وبحد أقصى رقمين عشريين، أو فاضي لإيقافه.</value></data>
+  <data name="AddressDeliveryZoneInvalid"><value>اختار محافظة متاحة.</value></data>
+  <data name="AddressDeliveryZoneRequired"><value>العنوان ده محتاج محافظة متاحة قبل إتمام الطلب. عدّل العنوان واختار المحافظة.</value></data>
+  <data name="ChatMessageInvalid"><value>اكتب رسالة (حتى 2000 حرف) أو ضيف لينك صورة.</value></data>
+  <data name="ChatImageUrlInvalid"><value>لينك الصورة لازم يكون لينك https صحيح.</value></data>
+  <data name="ChatConversationClosed"><value>المحادثة دي مقفولة.</value></data>
+  <data name="ChatConversationNotFound"><value>المحادثة غير موجودة.</value></data>
+  <data name="ChatConflict"><value>الرسالة ما اتبعتتش. حاول تاني.</value></data>
+  <data name="NotificationNewMessage"><value>رسالة جديدة بخصوص {0}.</value></data>
+  <data name="TooManyRequests"><value>طلبات كتير. حاول تاني بعد {0} دقيقة.</value></data>
+  <data name="LoginBlocked"><value>محاولات غلط كتير. حاول تاني بعد {0} دقيقة.</value></data>
+  <data name="RateLimitsInvalid"><value>راجع الأرقام: محاولات الدخول من 1 لـ 100، والدقايق من 1 لـ 1440، وباقي الحدود من 1 لـ 10000.</value></data>
+  <data name="ConcurrentUpdate"><value>حد تاني عدّل نفس البيانات في نفس الوقت. حدّث الصفحة وحاول تاني.</value></data>
+  <data name="Unauthorized"><value>من فضلك سجّل الدخول تاني: التوكن مش موجود أو غلط أو انتهى.</value></data>
+  <data name="Forbidden"><value>مش مسموحلك تعمل الإجراء ده.</value></data>
+  <data name="NotFound"><value>العنوان ده مش موجود في الـ API.</value></data>
+  <data name="MethodNotAllowed"><value>طريقة الطلب دي (HTTP method) مش مسموحة للعنوان ده.</value></data>
+  <data name="UnsupportedMediaType"><value>ابعت جسم الطلب بصيغة JSON (Content-Type: application/json).</value></data>
+  <data name="ServerError"><value>حصلت مشكلة عندنا. حاول تاني، ولو اتكررت ابعت الـ traceId للدعم.</value></data>
+  <data name="RequestFailed"><value>الطلب ما اتنفذش.</value></data>
+  <data name="ValidationFailed"><value>فيه حقول مش صحيحة. راجع قائمة errors.</value></data>
+  <data name="InvalidRequest"><value>الطلب مش صحيح.</value></data>
+  <data name="RequestBodyRequired"><value>جسم الطلب (body) مطلوب.</value></data>
+  <data name="InvalidJson"><value>جسم الطلب مش JSON صحيح.</value></data>
+  <data name="InvalidFieldFormat"><value>القيمة دي نوعها أو صيغتها غلط.</value></data>
+  <data name="InvalidEnumValue"><value>استخدم قيمة من دول: {0}.</value></data>
+  <data name="InvalidFieldValue"><value>القيمة '{0}' مش صحيحة.</value></data>
+  <data name="FieldMustBeNumber"><value>الحقل ده لازم يكون رقم.</value></data>
+  <data name="FieldRequired"><value>الحقل ده مطلوب.</value></data>
+  <data name="InvalidPagination"><value>page لازم تكون 1 أو أكتر، وpageSize (أو take) من 1 لـ 100.</value></data>
+  <data name="InvalidFilter"><value>أرقام الفلاتر لازم تكون أكبر من صفر.</value></data>
+  <data name="RefreshTokenInvalid"><value>الـ refresh token غلط أو انتهى. سجّل الدخول تاني.</value></data>
+  <data name="DescriptionLength"><value>الوصف بحد أقصى 4000 حرف.</value></data>
+  <data name="ProductNotReady"><value>لا يمكن نشر المنتج حاليًا.</value></data>
+  <data name="ProductNotReadyInactive"><value>المنتج غير مفعّل.</value></data>
+  <data name="ProductNotReadyCategory"><value>تصنيف المنتج غير مفعّل أو غير موجود.</value></data>
+  <data name="ProductNotReadyBrand"><value>البراند الخاص بالمنتج غير مفعّل.</value></data>
+  <data name="ProductNotReadyVariant"><value>المنتج يحتاج نوعًا (Variant) مفعّلًا واحدًا على الأقل.</value></data>
+  <data name="ProductImageNotFound"><value>صورة المنتج غير موجودة.</value></data>
+  <data name="ImageUrlInvalid"><value>رابط الصورة يجب أن يكون رابط https:// صحيحًا.</value></data>
+  <data name="ImageVariantInvalid"><value>هذا النوع (Variant) لا يتبع هذا المنتج.</value></data>
+  <data name="ImageUrlRequired"><value>رابط الصورة مطلوب.</value></data>
+  <data name="ImageUrlLength"><value>رابط الصورة لا يزيد عن 1000 حرف.</value></data>
+  <data name="ImageAltTextLength"><value>وصف الصورة لا يزيد عن 300 حرف.</value></data>
+  <data name="ImageSortOrderInvalid"><value>الترتيب يجب أن يكون بين 0 و10000.</value></data>
+  <data name="InvalidPriceRange"><value>أقل سعر لا يمكن أن يكون أكبر من أعلى سعر.</value></data>
+  <data name="InvalidSearch"><value>نص البحث لا يزيد عن 100 حرف.</value></data>
+  <data name="InvalidSort"><value>ترتيب غير معروف. استخدم relevance أو name أو price_asc أو price_desc أو newest.</value></data>
+  <data name="ResetCodeInvalid"><value>الكود غير صحيح أو انتهت صلاحيته. اطلب كودًا جديدًا وحاول مرة أخرى.</value></data>
+  <data name="ResetCodeRequired"><value>الكود مطلوب.</value></data>
+  <data name="ResetCodeFormat"><value>الكود مكوّن من 6 أرقام.</value></data>
+  <data name="PasswordResetFailed"><value>تعذّر تغيير كلمة المرور. اختر كلمة مرور مختلفة وحاول مرة أخرى.</value></data>
+  <data name="ImageRequired"><value>اختار ملف صورة للرفع.</value></data>
+  <data name="ImageTooLarge"><value>حجم الصورة لازم يكون 5 ميجا أو أقل.</value></data>
+  <data name="ImageTypeInvalid"><value>ارفع صورة بصيغة JPEG أو PNG أو WebP.</value></data>
+</root>

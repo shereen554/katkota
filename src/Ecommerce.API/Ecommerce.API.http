@@ -1,0 +1,11 @@
+@Ecommerce_API_HostAddress = https://localhost:7148
+
+GET {{Ecommerce_API_HostAddress}}/api/system/ping
+Accept: application/json
+
+###
+
+GET {{Ecommerce_API_HostAddress}}/api/system/database
+Accept: application/json
+
+###

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260"><style>@import url('https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&amp;family=Cormorant+Garamond:wght@500;600&amp;display=swap');</style>
+  <rect width="720" height="260" fill="#faf6f0"/>
+  <g transform="translate(450 10)"><rect width="240" height="240" rx="56" fill="#cbb089"/>
+    <text x="120" y="186" text-anchor="middle" font-family="'El Messiri',serif" font-weight="700" font-size="150" fill="#161414">د</text>
+    <g fill="#c8102e"><path d="M120 62 L88 44 Q80 40 80 50 V74 Q80 84 88 80 Z"/><path d="M120 62 L152 44 Q160 40 160 50 V74 Q160 84 152 80 Z"/><circle cx="120" cy="62" r="10"/></g></g>
+  <text x="420" y="148" direction="rtl" text-anchor="start" font-family="'El Messiri',serif" font-weight="700" font-size="100" fill="#161414">دلال</text>
+  <text x="420" y="208" text-anchor="end" font-family="'Cormorant Garamond',Georgia,serif" font-weight="600" font-size="34" letter-spacing="10" fill="#161414">DALAL</text>
+  <rect x="360" y="226" width="60" height="4" fill="#c8102e"/>
+</svg>

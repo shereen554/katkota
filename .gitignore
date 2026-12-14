@@ -1,0 +1,29 @@
+## .NET
+bin/
+obj/
+logs/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Visual Studio
+.vscode/
+.idea/
+
+## Secrets / local config
+appsettings.Development.local.json
+*.pfx
+*.snk
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Server secrets (upload directly to the host, never commit)
+appsettings.Production.json
+publish/
+
+## Uploaded files (product images) saved by the API
+uploads/

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171b34">
+  <title>متجرنا | تصور واجهة المرحلة الأولى</title>
+  <meta name="description" content="تصور تفاعلي لصفحات إدارة المتجر وتجربة العميل في المرحلة الأولى.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="الصفحة الرئيسية"><span class="brand-mark">م</span><span><strong>متجرنا</strong><small>مساحة الإدارة</small></span></a>
+      <div class="sidebar-caption">المرحلة الأولى</div>
+      <nav class="nav" id="admin-nav" aria-label="صفحات الإدارة"></nav>
+      <div class="sidebar-caption customer-caption">تجربة العميل</div>
+      <nav class="nav" id="customer-nav" aria-label="صفحات العميل"></nav>
+      <div class="sidebar-bottom"><span class="dot"></span><span>تصور واجهة محلي</span><small>متصل بالـ API حيث يتوفر</small></div>
+    </aside>
+    <div class="main-column">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menu-button" type="button" aria-label="فتح القائمة">☰</button>
+        <div class="crumb"><span>المرحلة الأولى</span><span class="crumb-sep">/</span><strong id="crumb-title">نظرة عامة</strong></div>
+        <div class="top-actions"><span class="environment-pill">نسخة تصميم وتجربة</span><button class="account-button" id="account-button" type="button"><span class="avatar">أ</span><span id="account-label">ربط الحساب</span></button></div>
+      </header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <dialog id="auth-dialog" class="auth-dialog">
+    <form method="dialog" class="dialog-close-row"><button class="icon-button" aria-label="إغلاق" type="submit">×</button></form>
+    <div class="dialog-icon">◈</div>
+    <h2>ربط الواجهة بالـ API</h2>
+    <p>سجّلي الدخول بحساب مسؤول لتظهر بيانات الكتالوج الحقيقية. التوكن محفوظ في ذاكرة هذه الصفحة فقط.</p>
+    <form id="auth-form" class="form-stack">
+      <label>عنوان الـ API<input id="api-base" type="url" value="http://127.0.0.1:5188" required></label>
+      <label>البريد الإلكتروني<input id="login-email" type="email" autocomplete="username" required placeholder="admin@example.com"></label>
+      <label>كلمة المرور<input id="login-password" type="password" autocomplete="current-password" required></label>
+      <p id="auth-error" class="form-error" role="alert" hidden></p>
+      <button type="submit" class="primary-button full">تسجيل الدخول</button>
+    </form>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
